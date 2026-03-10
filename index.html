@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+
+    <div class="logo-container">
+        <span id="homeIcon" title="Home">🏠</span>
+        <span class="logo-text">Jim Rixon</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><button id="aboutBtn">About Me</button></li>
+        <li><button id="skillsBtn">Skills</button></li>
+        <li><button id="projectsBtn">Projects</button></li>
+        <li><button id="recommendationsBtn">Recommendations</button></li>
+    </ul>
+
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <h1>Welcome to My Portfolio</h1>
+    <p>This is a clean and simple layout.</p>
+</section>
+
+<!-- About Me Section -->
+<section id="about" class="about">
+
+    <div class="about-container">
+
+        <!-- Initials Avatar -->
+        <div class="profile-avatar">JR</div>
+
+        <h2 class="about-name">Jim Rixon</h2>
+
+        <p class="about-text">
+            I am a computer science student interested in systems engineering,
+            low-level programming, and understanding how computers work from
+            hardware up through software. I enjoy learning languages like Go,
+            C, and Fortran while exploring operating systems, networking,
+            and computer architecture.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Go</div>
+        <div class="skill">C</div>
+        <div class="skill">Fortran</div>
+        <div class="skill">Systems Engineering</div>
+        <div class="skill">Computer Architecture</div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Smart Home Dashboard</h3>
+            <p>A web-based dashboard to monitor and control IoT devices in real time. Built using React and Node.js with MQTT integration.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Go File Analyzer</h3>
+            <p>A command-line tool written in Go to analyze file structures, count word frequencies, and generate reports in CSV format.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Retro Game Emulator</h3>
+            <p>A lightweight emulator for classic 8-bit games written in C, with custom keyboard mapping and save-state functionality.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Recommendations Section -->
+<section id="recommendations" class="recommendations">
+
+    <h2>Recommendations</h2>
+
+    <div class="recommendations-container">
+
+        <div class="recommendation-card">
+            <p>"Jim is an exceptional student with a sharp mind for systems engineering.
+                His projects are always well thought out and executed with precision."</p>
+            <h4>- Prof. Alice Johnson</h4>
+        </div>
+
+        <div class="recommendation-card">
+            <p>"I worked with Jim on a team project and was impressed by his ability
+                to tackle complex problems and mentor others along the way."</p>
+            <h4>- Nate Brown, Team Lead</h4>
+        </div>
+
+        <div class="recommendation-card">
+            <p>"Jim has a remarkable work ethic and a passion for learning. His portfolio
+                demonstrates both creativity and technical skill."</p>
+            <h4>- Michelle Lee, Mentor</h4>
+        </div>
+
+    </div>
+
+    <!-- Add Recommendation Button -->
+    <button id="addRecommendationBtn">Add Recommendation</button>
+
+</section>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
